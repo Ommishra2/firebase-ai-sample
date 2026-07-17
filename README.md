@@ -139,7 +139,7 @@ are blocking requests from your app. Here's how to resolve it:
 1.  Go to the Firebase console using the link provided in the error message.
 2.  Check that the security rules are what you expect. In particular,
     `timestamp.date` should be in the future.
-3.  Reload the web preview, 
+3.  Reload the web preview, If necessary..
 
 ## Docs
 
